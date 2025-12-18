@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TaskOps.Api/TaskOps.Api.csproj" />
+  <Project Path="TaskOps.Tests/TaskOps.Tests.csproj" />
+</Solution>
